@@ -1,0 +1,9 @@
+com\sporsite\backend\model\MatchStats.class
+com\sporsite\backend\model\Team.class
+com\sporsite\backend\model\League.class
+com\sporsite\backend\controller\SportController.class
+com\sporsite\backend\model\Match.class
+com\sporsite\backend\model\MatchEvent.class
+com\sporsite\backend\model\StandingRow.class
+com\sporsite\backend\service\DataService.class
+com\sporsite\backend\BackendApplication.class
